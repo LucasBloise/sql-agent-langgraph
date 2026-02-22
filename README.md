@@ -234,10 +234,4 @@ The agent uses the [Chinook](https://github.com/lerocha/chinook-database) sample
 | `LANGSMITH_TRACING` | No       | Enable LangSmith tracing (`true`/`false`) |
 | `LANGSMITH_API_KEY` | No       | LangSmith API key for tracing             |
 
-## License
 
-[Add your license here]
-
-## Contributing
-
-[Add contribution guidelines here]
